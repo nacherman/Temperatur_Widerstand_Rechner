@@ -1,0 +1,9 @@
+# Laufzeit-Abhaengigkeiten der Anwendung
+# tkinter ist Bestandteil der Python-Standardbibliothek (Windows/macOS)
+# und muss unter Linux ggf. ueber das Systempaket python3-tk nachinstalliert werden.
+
+# Optionale Abhaengigkeiten zur Erzeugung der Diagramme im Ordner docs/
+schemdraw>=0.18
+matplotlib>=3.7
+numpy>=1.24
+pillow>=9.0
